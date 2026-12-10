@@ -1,15 +1,65 @@
 {
-  "generated_at": "2026-12-10T15:53:31.342318+00:00",
+  "generated_at": "2026-12-10T16:06:33.711056+00:00",
   "counts": {
-    "all": 23,
-    "big_deals": 3,
-    "govt_leader_orders": 0,
+    "all": 44,
+    "big_deals": 12,
+    "govt_leader_orders": 12,
     "yoy_results": 12,
     "sector_leaders": 8
   },
   "items": [
     {
-      "id": "RSS_DEAL_ITI_0",
+      "id": "RSS_DEAL_BSESHARESFAL_0",
+      "category": "BIG_DEAL",
+      "badge": "BIG MARKET DEAL",
+      "ticker": "BSESHARESFAL",
+      "company_name": "BSE Shares Fall 4%",
+      "price": null,
+      "headline": "BSE Shares Fall 4% In Early Trade On \u20b92,186 Crore Bulk Deals As Stock Joins Nifty 50 Index",
+      "meta": "Kotak Neo"
+    },
+    {
+      "id": "RSS_DEAL_98353CROREBL_1",
+      "category": "BIG_DEAL",
+      "badge": "BIG MARKET DEAL",
+      "ticker": "98353CROREBL",
+      "company_name": "\u20b998,353 Crore Block Deal",
+      "price": null,
+      "headline": "\u20b998,353 Crore Block Deal Wave: Who Is Absorbing India\u2019s Stock Supply?",
+      "meta": "NiftyTrader"
+    },
+    {
+      "id": "RSS_DEAL_BULKANDBLOCK_2",
+      "category": "BIG_DEAL",
+      "badge": "BIG MARKET DEAL",
+      "ticker": "BULKANDBLOCK",
+      "company_name": "Bulk and Block Deals",
+      "price": null,
+      "headline": "Bulk and Block Deals in India: NSE and BSE Report Them Same Day",
+      "meta": "Multibagg AI"
+    },
+    {
+      "id": "RSS_DEAL_BULKANDBLOCK_3",
+      "category": "BIG_DEAL",
+      "badge": "BIG MARKET DEAL",
+      "ticker": "BULKANDBLOCK",
+      "company_name": "Bulk and block deals:",
+      "price": null,
+      "headline": "Bulk and block deals: Massachusetts Institute of Technology picks up 1.53% stake in Renaissance Global",
+      "meta": "Moneycontrol.com"
+    },
+    {
+      "id": "RSS_DEAL_SANOFIINDIAP_4",
+      "category": "BIG_DEAL",
+      "badge": "BIG MARKET DEAL",
+      "ticker": "SANOFIINDIAP",
+      "company_name": "Sanofi India promoter group",
+      "price": null,
+      "headline": "Sanofi India promoter group shifts 15.20% stake via block deal",
+      "meta": "scanx.trade"
+    },
+    {
+      "id": "RSS_DEAL_ITI_5",
       "category": "BIG_DEAL",
       "badge": "BIG MARKET DEAL",
       "ticker": "ITI",
@@ -19,7 +69,37 @@
       "meta": "Business Standard"
     },
     {
-      "id": "RSS_DEAL_SIEMENS_1",
+      "id": "RSS_DEAL_ADANIENTERPR_6",
+      "category": "BIG_DEAL",
+      "badge": "BIG MARKET DEAL",
+      "ticker": "ADANIENTERPR",
+      "company_name": "Adani Enterprises Shares Fall",
+      "price": null,
+      "headline": "Adani Enterprises Shares Fall Over 2% After \u20b92,498 Crore Bulk Deal",
+      "meta": "Kotak Neo"
+    },
+    {
+      "id": "RSS_DEAL_BULKBLOCKDEA_7",
+      "category": "BIG_DEAL",
+      "badge": "BIG MARKET DEAL",
+      "ticker": "BULKBLOCKDEA",
+      "company_name": "Bulk, block deals on",
+      "price": null,
+      "headline": "Bulk, block deals on March 12: Kaynes Technology, Shaily Engineering, Enviro Infra Engineers, others record large deals; details",
+      "meta": "Upstox"
+    },
+    {
+      "id": "RSS_DEAL_BSESHAREPRIC_8",
+      "category": "BIG_DEAL",
+      "badge": "BIG MARKET DEAL",
+      "ticker": "BSESHAREPRIC",
+      "company_name": "BSE Share Price Falls",
+      "price": null,
+      "headline": "BSE Share Price Falls 3% After Rs 2,186 Crore BSE Stake Sale",
+      "meta": "Univest"
+    },
+    {
+      "id": "RSS_DEAL_SIEMENS_9",
       "category": "BIG_DEAL",
       "badge": "BIG MARKET DEAL",
       "ticker": "SIEMENS",
@@ -29,7 +109,7 @@
       "meta": "Moneycontrol.com"
     },
     {
-      "id": "RSS_DEAL_ITI_2",
+      "id": "RSS_DEAL_ITI_10",
       "category": "BIG_DEAL",
       "badge": "BIG MARKET DEAL",
       "ticker": "ITI",
@@ -37,6 +117,136 @@
       "price": null,
       "headline": "Urban Company jumps 16% after SBI MF buys additional stake via bulk deal",
       "meta": "Business Standard"
+    },
+    {
+      "id": "RSS_DEAL_SHIPROCKETSH_11",
+      "category": "BIG_DEAL",
+      "badge": "BIG MARKET DEAL",
+      "ticker": "SHIPROCKETSH",
+      "company_name": "Shiprocket Shares Surge 9%",
+      "price": null,
+      "headline": "Shiprocket Shares Surge 9% As Goldman Sachs Buys Stake Via Bulk Deal",
+      "meta": "Kotak Neo"
+    },
+    {
+      "id": "ORDER_STOCKMARKETT_0",
+      "category": "GOVT_LEADER_ORDER",
+      "badge": "GOVT / LEADER ORDER",
+      "ticker": "STOCKMARKETT",
+      "company_name": "Stock Market: This Smallcap",
+      "price": null,
+      "headline": "Stock Market: This Smallcap Stock Gets Rs 133-Crore NHAI Order. Do You Own?",
+      "meta": "NDTV"
+    },
+    {
+      "id": "ORDER_ORIENTTECHNO_1",
+      "category": "GOVT_LEADER_ORDER",
+      "badge": "GOVT / LEADER ORDER",
+      "ticker": "ORIENTTECHNO",
+      "company_name": "Orient Technologies",
+      "price": null,
+      "headline": "Orient Technologies wins \u20b976.20 crore NPCI server supply order",
+      "meta": "scanx.trade"
+    },
+    {
+      "id": "ORDER_HAL_2",
+      "category": "GOVT_LEADER_ORDER",
+      "badge": "GOVT / LEADER ORDER",
+      "ticker": "HAL",
+      "company_name": "Hindustan Aeronautics",
+      "price": null,
+      "headline": "HAL share price jumps 5% to 52-week high after \u20b9650-crore defence contract, stock up 32% in 6 months | What lies ahead",
+      "meta": "Livemint"
+    },
+    {
+      "id": "ORDER_BEML_3",
+      "category": "GOVT_LEADER_ORDER",
+      "badge": "GOVT / LEADER ORDER",
+      "ticker": "BEML",
+      "company_name": "BEML",
+      "price": null,
+      "headline": "BEML secures INR 320 crore order from Coal India for 190-tonne mining dumpers",
+      "meta": "PropNewsTime"
+    },
+    {
+      "id": "ORDER_DILIPBUILDCO_4",
+      "category": "GOVT_LEADER_ORDER",
+      "badge": "GOVT / LEADER ORDER",
+      "ticker": "DILIPBUILDCO",
+      "company_name": "Dilip Buildcon shares up",
+      "price": null,
+      "headline": "Dilip Buildcon shares up more than 3% on Rs 578.60 crore order win from NBCC",
+      "meta": "Moneycontrol.com"
+    },
+    {
+      "id": "ORDER_BIGORDERSOLA_5",
+      "category": "GOVT_LEADER_ORDER",
+      "badge": "GOVT / LEADER ORDER",
+      "ticker": "BIGORDERSOLA",
+      "company_name": "Big Order: Solarworld Energy",
+      "price": null,
+      "headline": "Big Order: Solarworld Energy Solutions Bags Rs 650-Crore Contract; Shares Rally 18%",
+      "meta": "News18"
+    },
+    {
+      "id": "ORDER_JANESTREET_6",
+      "category": "GOVT_LEADER_ORDER",
+      "badge": "GOVT / LEADER ORDER",
+      "ticker": "JANESTREET",
+      "company_name": "\u200bJane Street",
+      "price": null,
+      "headline": "\u200bJane Street Gets Tribunal Nod for Access to Counterparty Order Logs in \u20b94,843 Crore Case",
+      "meta": "The 420.in"
+    },
+    {
+      "id": "ORDER_CUMMINSINDIA_7",
+      "category": "GOVT_LEADER_ORDER",
+      "badge": "GOVT / LEADER ORDER",
+      "ticker": "CUMMINSINDIA",
+      "company_name": "Cummins India",
+      "price": null,
+      "headline": "Cummins India gets CIT appeal order deleting \u20b97.67 crore tax demand",
+      "meta": "scanx.trade"
+    },
+    {
+      "id": "ORDER_HAL_8",
+      "category": "GOVT_LEADER_ORDER",
+      "badge": "GOVT / LEADER ORDER",
+      "ticker": "HAL",
+      "company_name": "Hindustan Aeronautics",
+      "price": null,
+      "headline": "HAL shares jump over 4% to 29-month high after Rs 650 crore defence order",
+      "meta": "Moneycontrol.com"
+    },
+    {
+      "id": "ORDER_RAYMOND_9",
+      "category": "GOVT_LEADER_ORDER",
+      "badge": "GOVT / LEADER ORDER",
+      "ticker": "RAYMOND",
+      "company_name": "Raymond",
+      "price": null,
+      "headline": "Raymond secures \u20b933 crore annual aerospace order from defence major",
+      "meta": "scanx.trade"
+    },
+    {
+      "id": "ORDER_JASHENGINEER_10",
+      "category": "GOVT_LEADER_ORDER",
+      "badge": "GOVT / LEADER ORDER",
+      "ticker": "JASHENGINEER",
+      "company_name": "Jash Engineering reports \u20b9124",
+      "price": null,
+      "headline": "Jash Engineering reports \u20b9124 crore order intake for November 2026",
+      "meta": "scanx.trade"
+    },
+    {
+      "id": "ORDER_MARINEELECTR_11",
+      "category": "GOVT_LEADER_ORDER",
+      "badge": "GOVT / LEADER ORDER",
+      "ticker": "MARINEELECTR",
+      "company_name": "Marine Electricals",
+      "price": null,
+      "headline": "Marine Electricals wins \u20b9393.52 crore order bundle from four clients",
+      "meta": "scanx.trade"
     },
     {
       "id": "YOY_RELIANCE",
