@@ -1,0 +1,67 @@
+{
+  "generated_at": "2026-12-10T15:45:37.094901+00:00",
+  "counts": {
+    "all": 5,
+    "big_deals": 0,
+    "govt_leader_orders": 0,
+    "yoy_results": 0,
+    "sector_leaders": 5
+  },
+  "items": [
+    {
+      "id": "LEADER_RELIANCE",
+      "category": "SECTOR_LEADER",
+      "badge": "SECTOR LEADER",
+      "ticker": "RELIANCE",
+      "company_name": "Reliance Industries",
+      "sector": "OIL_GAS_ENERGY",
+      "price": null,
+      "headline": "#1 Conglomerate / Energy / Retail \u2014 core sector benchmark candidate.",
+      "meta": "OIL GAS ENERGY"
+    },
+    {
+      "id": "LEADER_BHARTIARTL",
+      "category": "SECTOR_LEADER",
+      "badge": "SECTOR LEADER",
+      "ticker": "BHARTIARTL",
+      "company_name": "Bharti Airtel",
+      "sector": "TELECOM",
+      "price": null,
+      "headline": "#1 Listed Telecom / Digital \u2014 core sector benchmark candidate.",
+      "meta": "TELECOM"
+    },
+    {
+      "id": "LEADER_TCS",
+      "category": "SECTOR_LEADER",
+      "badge": "SECTOR LEADER",
+      "ticker": "TCS",
+      "company_name": "Tata Consultancy Services",
+      "sector": "IT_SERVICES",
+      "price": null,
+      "headline": "#1 IT Services Exporter \u2014 core sector benchmark candidate.",
+      "meta": "IT SERVICES"
+    },
+    {
+      "id": "LEADER_HDFCBANK",
+      "category": "SECTOR_LEADER",
+      "badge": "SECTOR LEADER",
+      "ticker": "HDFCBANK",
+      "company_name": "HDFC Bank",
+      "sector": "BANKING",
+      "price": null,
+      "headline": "#1 Private Sector Bank \u2014 core sector benchmark candidate.",
+      "meta": "BANKING"
+    },
+    {
+      "id": "LEADER_HAL",
+      "category": "SECTOR_LEADER",
+      "badge": "SECTOR LEADER",
+      "ticker": "HAL",
+      "company_name": "Hindustan Aeronautics",
+      "sector": "DEFENCE",
+      "price": null,
+      "headline": "#1 Aerospace & Defence PSU \u2014 core sector benchmark candidate.",
+      "meta": "DEFENCE"
+    }
+  ]
+}
