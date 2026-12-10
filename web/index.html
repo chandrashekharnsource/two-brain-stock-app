@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Two-Brain Stock &amp; Portfolio App</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top-header">
+    <div class="brand">Two-Brain Stock App <span class="ver">v2.1</span></div>
+    <div class="disclaimer-mini">Decision-support tool only • Not investment advice</div>
+  </header>
+
+  <!-- YouTube-Style 3-Tab Switcher -->
+  <nav class="yt-tabs" role="tablist" aria-label="App Sections">
+    <button id="tab-btn-radar" class="yt-tab active" data-tab="radar" role="tab" aria-selected="true">
+      📰 Radar
+    </button>
+    <button id="tab-btn-analyzer" class="yt-tab" data-tab="analyzer" role="tab" aria-selected="false">
+      🔬 Analyzer
+    </button>
+    <button id="tab-btn-portfolio" class="yt-tab" data-tab="portfolio" role="tab" aria-selected="false">
+      💼 Portfolio
+    </button>
+  </nav>
+
+  <main class="container">
+    <!-- TAB 1: MARKET RADAR ("THE NEWSPAPER") -->
+    <section id="tab-radar" class="tab-panel active">
+      <div class="panel-head">
+        <h2>Market Radar ("Newspaper")</h2>
+        <p class="sub">Lightweight discovery feed. Tap <strong>Get Report</strong> to auto-run deep analysis.</p>
+      </div>
+
+      <div id="radar-filters" class="filter-row">
+        <button class="chip active" data-filter="ALL">All</button>
+        <button class="chip" data-filter="BIG_DEAL">Big Deals</button>
+        <button class="chip" data-filter="GOVT_LEADER_ORDER">Orders</button>
+        <button class="chip" data-filter="YOY_RESULTS">YoY Results</button>
+        <button class="chip" data-filter="SECTOR_LEADER">Sector Leaders</button>
+      </div>
+
+      <div id="radar-status" class="status-note">Loading latest radar feed...</div>
+      <div id="radar-list" class="card-list"></div>
+    </section>
+
+    <!-- TAB 2: MANUAL ANALYZER ("THE ENGINE") -->
+    <section id="tab-analyzer" class="tab-panel">
+      <div class="panel-head">
+        <h2>Manual Stock Analyzer</h2>
+        <p class="sub">Two-Brain v1.1 evaluation: survival &amp; liquidity gates, quant, product moat &amp; valuation.</p>
+      </div>
+
+      <form id="analyzer-form" class="search-bar">
+        <input
+          id="ticker-input"
+          type="text"
+          placeholder="Enter NSE ticker (e.g. RELIANCE, IDEA, TCS)"
+          autocomplete="off"
+          required
+        />
+        <button type="submit" class="btn btn-primary">Analyze</button>
+      </form>
+
+      <div id="analyzer-status" class="status-note">Enter a ticker or tap <strong>Get Report</strong> from Radar.</div>
+      <div id="analyzer-result"></div>
+    </section>
+
+    <!-- TAB 3: PORTFOLIO & WEALTH VAULT -->
+    <section id="tab-portfolio" class="tab-panel">
+      <div class="panel-head">
+        <h2>Portfolio &amp; Retirement Vault</h2>
+        <p class="sub">Track holdings, run safety checks, project retirement compounding &amp; export PDFs.</p>
+      </div>
+
+      <form id="portfolio-form" class="holding-form">
+        <input id="pf-ticker" type="text" placeholder="Ticker (e.g. RELIANCE)" required />
+        <input id="pf-qty" type="number" step="any" min="0" placeholder="Qty (opt)" />
+        <input id="pf-buy" type="number" step="any" min="0" placeholder="Buy ₹ (opt)" />
+        <button type="submit" class="btn btn-secondary">+ Add</button>
+      </form>
+
+      <div class="action-row">
+        <button id="btn-test-portfolio" class="btn btn-primary">🛡️ Test My Portfolio Is Safe</button>
+        <button id="btn-portfolio-pdf" class="btn btn-outline" disabled>📄 Generate Report (PDF)</button>
+      </div>
+
+      <div id="portfolio-safety-banner"></div>
+      <div id="portfolio-list" class="card-list"></div>
+
+      <!-- Retirement / Step-Up SIP Runway Box -->
+      <div class="card retire-card">
+        <h3>Retirement &amp; Step-Up SIP Runway</h3>
+        <div class="retire-grid">
+          <label>Years to Goal
+            <input id="ret-years" type="number" min="1" max="45" value="15" />
+          </label>
+          <label>Target Corpus (₹ Cr)
+            <input id="ret-corpus" type="number" step="0.1" min="0.1" value="3.0" />
+          </label>
+          <label>Annual Step-Up (%)
+            <input id="ret-stepup" type="number" step="1" min="0" max="30" value="10" />
+          </label>
+          <label>Expected Return (% p.a.)
+            <input id="ret-rate" type="number" step="0.5" min="4" max="20" value="12" />
+          </label>
+        </div>
+        <button id="btn-calc-retirement" class="btn btn-secondary">Calculate Monthly Plan</button>
+        <div id="retirement-output" class="retire-out"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Printable / PDF Report Modal or View -->
+  <div id="report-modal" class="modal hidden" aria-hidden="true">
+    <div class="modal-box">
+      <div class="modal-top">
+        <strong id="report-title">Full Report</strong>
+        <div>
+          <button id="btn-print-report" class="btn btn-primary btn-sm">🖨️ Save / Print PDF</button>
+          <button id="btn-close-report" class="btn btn-outline btn-sm">✕</button>
+        </div>
+      </div>
+      <div id="report-body" class="report-body"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
