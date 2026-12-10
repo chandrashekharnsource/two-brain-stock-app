@@ -1,13 +1,163 @@
 {
-  "generated_at": "2026-12-10T15:45:37.094901+00:00",
+  "generated_at": "2026-12-10T15:53:31.342318+00:00",
   "counts": {
-    "all": 5,
-    "big_deals": 0,
+    "all": 23,
+    "big_deals": 3,
     "govt_leader_orders": 0,
-    "yoy_results": 0,
-    "sector_leaders": 5
+    "yoy_results": 12,
+    "sector_leaders": 8
   },
   "items": [
+    {
+      "id": "RSS_DEAL_ITI_0",
+      "category": "BIG_DEAL",
+      "badge": "BIG MARKET DEAL",
+      "ticker": "ITI",
+      "company_name": "ITI",
+      "price": null,
+      "headline": "Ramco Systems zooms 12% after promoter buys additional stake via bulk deal",
+      "meta": "Business Standard"
+    },
+    {
+      "id": "RSS_DEAL_SIEMENS_1",
+      "category": "BIG_DEAL",
+      "badge": "BIG MARKET DEAL",
+      "ticker": "SIEMENS",
+      "company_name": "Siemens",
+      "price": null,
+      "headline": "BSE shares fall 2.5% on profit booking after Nifty inclusion; Ujjivan SFB, Siemens India rise up to 2.5%...",
+      "meta": "Moneycontrol.com"
+    },
+    {
+      "id": "RSS_DEAL_ITI_2",
+      "category": "BIG_DEAL",
+      "badge": "BIG MARKET DEAL",
+      "ticker": "ITI",
+      "company_name": "ITI",
+      "price": null,
+      "headline": "Urban Company jumps 16% after SBI MF buys additional stake via bulk deal",
+      "meta": "Business Standard"
+    },
+    {
+      "id": "YOY_RELIANCE",
+      "category": "YOY_RESULTS",
+      "badge": "STRONG YoY RESULTS",
+      "ticker": "RELIANCE",
+      "company_name": "Reliance Industries",
+      "price": 1278.8,
+      "headline": "Quarterly growth alert: Revenue +29.8% YoY | Net Profit +40.7% YoY.",
+      "meta": "YoY Earnings Screen"
+    },
+    {
+      "id": "YOY_BHARTIARTL",
+      "category": "YOY_RESULTS",
+      "badge": "STRONG YoY RESULTS",
+      "ticker": "BHARTIARTL",
+      "company_name": "Bharti Airtel",
+      "price": 2000.0,
+      "headline": "Quarterly growth alert: Revenue +16.7% YoY | Net Profit +26.0% YoY.",
+      "meta": "YoY Earnings Screen"
+    },
+    {
+      "id": "YOY_TCS",
+      "category": "YOY_RESULTS",
+      "badge": "STRONG YoY RESULTS",
+      "ticker": "TCS",
+      "company_name": "Tata Consultancy Services",
+      "price": 2670.1,
+      "headline": "Quarterly growth alert: Revenue +11.2% YoY | Net Profit +15.0% YoY.",
+      "meta": "YoY Earnings Screen"
+    },
+    {
+      "id": "YOY_HDFCBANK",
+      "category": "YOY_RESULTS",
+      "badge": "STRONG YoY RESULTS",
+      "ticker": "HDFCBANK",
+      "company_name": "HDFC Bank",
+      "price": 854.0,
+      "headline": "Quarterly growth alert: Revenue +80.8% YoY | Net Profit +21.3% YoY.",
+      "meta": "YoY Earnings Screen"
+    },
+    {
+      "id": "YOY_ICICIBANK",
+      "category": "YOY_RESULTS",
+      "badge": "STRONG YoY RESULTS",
+      "ticker": "ICICIBANK",
+      "company_name": "ICICI Bank",
+      "price": 1660.0,
+      "headline": "Quarterly growth alert: Revenue +15.8% YoY | Net Profit +22.1% YoY.",
+      "meta": "YoY Earnings Screen"
+    },
+    {
+      "id": "YOY_SBIN",
+      "category": "YOY_RESULTS",
+      "badge": "STRONG YoY RESULTS",
+      "ticker": "SBIN",
+      "company_name": "State Bank of India",
+      "price": 1130.5,
+      "headline": "Quarterly growth alert: Revenue +7.8% YoY | Net Profit +20.4% YoY.",
+      "meta": "YoY Earnings Screen"
+    },
+    {
+      "id": "YOY_LT",
+      "category": "YOY_RESULTS",
+      "badge": "STRONG YoY RESULTS",
+      "ticker": "LT",
+      "company_name": "Larsen & Toubro",
+      "price": 4113.0,
+      "headline": "Quarterly growth alert: Revenue +16.9% YoY | Net Profit +32.5% YoY.",
+      "meta": "YoY Earnings Screen"
+    },
+    {
+      "id": "YOY_HAL",
+      "category": "YOY_RESULTS",
+      "badge": "STRONG YoY RESULTS",
+      "ticker": "HAL",
+      "company_name": "Hindustan Aeronautics",
+      "price": 5475.0,
+      "headline": "Quarterly growth alert: Revenue +14.9% YoY | Net Profit +15.9% YoY.",
+      "meta": "YoY Earnings Screen"
+    },
+    {
+      "id": "YOY_BEL",
+      "category": "YOY_RESULTS",
+      "badge": "STRONG YoY RESULTS",
+      "ticker": "BEL",
+      "company_name": "Bharat Electronics",
+      "price": 419.3,
+      "headline": "Quarterly growth alert: Revenue +26.5% YoY | Net Profit +19.9% YoY.",
+      "meta": "YoY Earnings Screen"
+    },
+    {
+      "id": "YOY_M&M",
+      "category": "YOY_RESULTS",
+      "badge": "STRONG YoY RESULTS",
+      "ticker": "M&M",
+      "company_name": "Mahindra & Mahindra",
+      "price": 3406.0,
+      "headline": "Quarterly growth alert: Revenue +25.6% YoY | Net Profit +25.8% YoY.",
+      "meta": "YoY Earnings Screen"
+    },
+    {
+      "id": "YOY_BAJFINANCE",
+      "category": "YOY_RESULTS",
+      "badge": "STRONG YoY RESULTS",
+      "ticker": "BAJFINANCE",
+      "company_name": "Bajaj Finance",
+      "price": 1073.4,
+      "headline": "Quarterly growth alert: Revenue +26.7% YoY | Net Profit +28.4% YoY.",
+      "meta": "YoY Earnings Screen"
+    },
+    {
+      "id": "YOY_TITAN",
+      "category": "YOY_RESULTS",
+      "badge": "STRONG YoY RESULTS",
+      "ticker": "TITAN",
+      "company_name": "Titan Company",
+      "price": 4813.7,
+      "headline": "Quarterly growth alert: Revenue +10.1% YoY | Net Profit +113.6% YoY.",
+      "meta": "YoY Earnings Screen"
+    },
     {
       "id": "LEADER_RELIANCE",
       "category": "SECTOR_LEADER",
@@ -15,7 +165,7 @@
       "ticker": "RELIANCE",
       "company_name": "Reliance Industries",
       "sector": "OIL_GAS_ENERGY",
-      "price": null,
+      "price": 1278.8,
       "headline": "#1 Conglomerate / Energy / Retail \u2014 core sector benchmark candidate.",
       "meta": "OIL GAS ENERGY"
     },
@@ -26,7 +176,7 @@
       "ticker": "BHARTIARTL",
       "company_name": "Bharti Airtel",
       "sector": "TELECOM",
-      "price": null,
+      "price": 2000.0,
       "headline": "#1 Listed Telecom / Digital \u2014 core sector benchmark candidate.",
       "meta": "TELECOM"
     },
@@ -37,7 +187,7 @@
       "ticker": "TCS",
       "company_name": "Tata Consultancy Services",
       "sector": "IT_SERVICES",
-      "price": null,
+      "price": 2670.1,
       "headline": "#1 IT Services Exporter \u2014 core sector benchmark candidate.",
       "meta": "IT SERVICES"
     },
@@ -48,9 +198,20 @@
       "ticker": "HDFCBANK",
       "company_name": "HDFC Bank",
       "sector": "BANKING",
-      "price": null,
+      "price": 854.0,
       "headline": "#1 Private Sector Bank \u2014 core sector benchmark candidate.",
       "meta": "BANKING"
+    },
+    {
+      "id": "LEADER_LT",
+      "category": "SECTOR_LEADER",
+      "badge": "SECTOR LEADER",
+      "ticker": "LT",
+      "company_name": "Larsen & Toubro",
+      "sector": "INFRASTRUCTURE",
+      "price": 4113.0,
+      "headline": "#1 Engineering & Construction \u2014 core sector benchmark candidate.",
+      "meta": "INFRASTRUCTURE"
     },
     {
       "id": "LEADER_HAL",
@@ -59,9 +220,31 @@
       "ticker": "HAL",
       "company_name": "Hindustan Aeronautics",
       "sector": "DEFENCE",
-      "price": null,
+      "price": 5475.0,
       "headline": "#1 Aerospace & Defence PSU \u2014 core sector benchmark candidate.",
       "meta": "DEFENCE"
+    },
+    {
+      "id": "LEADER_M&M",
+      "category": "SECTOR_LEADER",
+      "badge": "SECTOR LEADER",
+      "ticker": "M&M",
+      "company_name": "Mahindra & Mahindra",
+      "sector": "AUTOMOBILES",
+      "price": 3406.0,
+      "headline": "#1 SUV & Tractor Leader \u2014 core sector benchmark candidate.",
+      "meta": "AUTOMOBILES"
+    },
+    {
+      "id": "LEADER_SUNPHARMA",
+      "category": "SECTOR_LEADER",
+      "badge": "SECTOR LEADER",
+      "ticker": "SUNPHARMA",
+      "company_name": "Sun Pharmaceutical",
+      "sector": "PHARMA",
+      "price": 1918.0,
+      "headline": "#1 Indian Pharma Company \u2014 core sector benchmark candidate.",
+      "meta": "PHARMA"
     }
   ]
 }
