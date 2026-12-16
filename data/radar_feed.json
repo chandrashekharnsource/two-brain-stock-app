@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:14:25.935064+00:00",
+  "generated_at": "2026-12-16T13:27:56.516741+00:00",
   "counts": {
     "all": 44,
     "big_deals": 12,
@@ -59,7 +59,17 @@
       "meta": "Kotak Neo"
     },
     {
-      "id": "RSS_DEAL_SANOFIINDIAP_5",
+      "id": "RSS_DEAL_GOLDMANSACHS_5",
+      "category": "BIG_DEAL",
+      "badge": "BIG MARKET DEAL",
+      "ticker": "GOLDMANSACHS",
+      "company_name": "Goldman Sachs, BNP Paribas",
+      "price": null,
+      "headline": "Goldman Sachs, BNP Paribas divest over 68 lakh BSE shares worth Rs 2,186 crore ahead of Nifty 50 inclusion",
+      "meta": "The Economic Times"
+    },
+    {
+      "id": "RSS_DEAL_SANOFIINDIAP_6",
       "category": "BIG_DEAL",
       "badge": "BIG MARKET DEAL",
       "ticker": "SANOFIINDIAP",
@@ -69,7 +79,7 @@
       "meta": "scanx.trade"
     },
     {
-      "id": "RSS_DEAL_ITI_6",
+      "id": "RSS_DEAL_ITI_7",
       "category": "BIG_DEAL",
       "badge": "BIG MARKET DEAL",
       "ticker": "ITI",
@@ -79,7 +89,7 @@
       "meta": "Business Standard"
     },
     {
-      "id": "RSS_DEAL_ZAGGLEPREPAI_7",
+      "id": "RSS_DEAL_ZAGGLEPREPAI_8",
       "category": "BIG_DEAL",
       "badge": "BIG MARKET DEAL",
       "ticker": "ZAGGLEPREPAI",
@@ -89,7 +99,7 @@
       "meta": "Upstox"
     },
     {
-      "id": "RSS_DEAL_URBANCOMPANY_8",
+      "id": "RSS_DEAL_URBANCOMPANY_9",
       "category": "BIG_DEAL",
       "badge": "BIG MARKET DEAL",
       "ticker": "URBANCOMPANY",
@@ -97,16 +107,6 @@
       "price": null,
       "headline": "Urban Company share price jumps over 15% after SBI Mutual Fund\u2019s stake buying via block deal",
       "meta": "Livemint"
-    },
-    {
-      "id": "RSS_DEAL_THYROCAREPRO_9",
-      "category": "BIG_DEAL",
-      "badge": "BIG MARKET DEAL",
-      "ticker": "THYROCAREPRO",
-      "company_name": "Thyrocare promoter Docon offloads",
-      "price": null,
-      "headline": "Thyrocare promoter Docon offloads 9.9 pc stake for Rs 986 crore",
-      "meta": "ET HealthWorld"
     },
     {
       "id": "RSS_DEAL_BSESHAREPRIC_10",
@@ -129,7 +129,17 @@
       "meta": "Moneycontrol.com"
     },
     {
-      "id": "ORDER_RAILTELSHARE_0",
+      "id": "ORDER_RAILTELCORPO_0",
+      "category": "GOVT_LEADER_ORDER",
+      "badge": "GOVT / LEADER ORDER",
+      "ticker": "RAILTELCORPO",
+      "company_name": "RailTel Corporation shares jump",
+      "price": null,
+      "headline": "RailTel Corporation shares jump 4% on securing order worth \u20b9525 crore from Indian Navy",
+      "meta": "Upstox"
+    },
+    {
+      "id": "ORDER_RAILTELSHARE_1",
       "category": "GOVT_LEADER_ORDER",
       "badge": "GOVT / LEADER ORDER",
       "ticker": "RAILTELSHARE",
@@ -137,16 +147,6 @@
       "price": null,
       "headline": "RailTel shares jump over 4% after bagging Rs 525 crore order from Indian Navy",
       "meta": "TradingView"
-    },
-    {
-      "id": "ORDER_PACEDIGITEKS_1",
-      "category": "GOVT_LEADER_ORDER",
-      "badge": "GOVT / LEADER ORDER",
-      "ticker": "PACEDIGITEKS",
-      "company_name": "Pace Digitek shares surge",
-      "price": null,
-      "headline": "Pace Digitek shares surge 6% on bagging order worth \u20b91,074 crore from Coal India",
-      "meta": "Upstox"
     },
     {
       "id": "ORDER_PACEDIGITEK_2",
@@ -169,57 +169,27 @@
       "meta": "Business Standard"
     },
     {
-      "id": "ORDER_PACEDIGITEK_4",
+      "id": "ORDER_STOCKMARKETT_4",
       "category": "GOVT_LEADER_ORDER",
       "badge": "GOVT / LEADER ORDER",
-      "ticker": "PACEDIGITEK",
-      "company_name": "Pace Digitek",
+      "ticker": "STOCKMARKETT",
+      "company_name": "Stock Market: This Smallcap",
       "price": null,
-      "headline": "Pace Digitek Secures Rs.1,074 Crore Order from Coal India Limited for 187.5 MW / 750 MWh Standalone BESS Project in Telangana | EquityBulls",
-      "meta": "Howl.Link"
+      "headline": "Stock Market: This Smallcap Stock Gets Rs 133-Crore NHAI Order. Do You Own?",
+      "meta": "NDTV"
     },
     {
-      "id": "ORDER_HIGHWAYINFRA_5",
+      "id": "ORDER_RAILTEL_5",
       "category": "GOVT_LEADER_ORDER",
       "badge": "GOVT / LEADER ORDER",
-      "ticker": "HIGHWAYINFRA",
-      "company_name": "Highway Infrastructure shares in",
+      "ticker": "RAILTEL",
+      "company_name": "RailTel",
       "price": null,
-      "headline": "Highway Infrastructure shares in top lane after \u20b9108 crore order win! Up 85% in 6 months | Should you buy?",
-      "meta": "Livemint"
+      "headline": "RailTel Wins Rs 525-Crore Indian Navy Network Maintenance Order and Shares Gain 1.34 Per Cent",
+      "meta": "Dalal Street Investment Journal"
     },
     {
-      "id": "ORDER_PACEDIGITEKS_6",
-      "category": "GOVT_LEADER_ORDER",
-      "badge": "GOVT / LEADER ORDER",
-      "ticker": "PACEDIGITEKS",
-      "company_name": "Pace Digitek shares jump",
-      "price": null,
-      "headline": "Pace Digitek shares jump 6% after winning \u20b91,074 crore Coal India order",
-      "meta": "CNBC TV18"
-    },
-    {
-      "id": "ORDER_BIGORDERSOLA_7",
-      "category": "GOVT_LEADER_ORDER",
-      "badge": "GOVT / LEADER ORDER",
-      "ticker": "BIGORDERSOLA",
-      "company_name": "Big Order: Solarworld Energy",
-      "price": null,
-      "headline": "Big Order: Solarworld Energy Solutions Bags Rs 650-Crore Contract; Shares Rally 18%",
-      "meta": "News18"
-    },
-    {
-      "id": "ORDER_COALINDIASHA_8",
-      "category": "GOVT_LEADER_ORDER",
-      "badge": "GOVT / LEADER ORDER",
-      "ticker": "COALINDIASHA",
-      "company_name": "Coal India shares jump",
-      "price": null,
-      "headline": "Coal India shares jump 1% as it bags Rs 8,000-cr solar-plus-storage project in Rajasthan",
-      "meta": "The Economic Times"
-    },
-    {
-      "id": "ORDER_SHELLINDIATO_9",
+      "id": "ORDER_SHELLINDIATO_6",
       "category": "GOVT_LEADER_ORDER",
       "badge": "GOVT / LEADER ORDER",
       "ticker": "SHELLINDIATO",
@@ -229,7 +199,7 @@
       "meta": "NDTV Profit"
     },
     {
-      "id": "ORDER_JASHENGINEER_10",
+      "id": "ORDER_JASHENGINEER_7",
       "category": "GOVT_LEADER_ORDER",
       "badge": "GOVT / LEADER ORDER",
       "ticker": "JASHENGINEER",
@@ -239,14 +209,44 @@
       "meta": "scanx.trade"
     },
     {
+      "id": "ORDER_PACEDIGITEKL_8",
+      "category": "GOVT_LEADER_ORDER",
+      "badge": "GOVT / LEADER ORDER",
+      "ticker": "PACEDIGITEKL",
+      "company_name": "Pace Digitek Limited",
+      "price": null,
+      "headline": "Pace Digitek Limited receives Rs 1,073.74 crore Coal India order",
+      "meta": "Multibagg AI"
+    },
+    {
+      "id": "ORDER_PACEDIGITEKS_9",
+      "category": "GOVT_LEADER_ORDER",
+      "badge": "GOVT / LEADER ORDER",
+      "ticker": "PACEDIGITEKS",
+      "company_name": "Pace Digitek shares surge",
+      "price": null,
+      "headline": "Pace Digitek shares surge 6% on bagging order worth \u20b91,074 crore from Coal India",
+      "meta": "Upstox"
+    },
+    {
+      "id": "ORDER_RAILTELCORPO_10",
+      "category": "GOVT_LEADER_ORDER",
+      "badge": "GOVT / LEADER ORDER",
+      "ticker": "RAILTELCORPO",
+      "company_name": "RailTel Corporation Shares Rise",
+      "price": null,
+      "headline": "RailTel Corporation Shares Rise After Rs 525 Crore Indian Navy Network Maintenance Order",
+      "meta": "Kalkine India"
+    },
+    {
       "id": "ORDER_HAL_11",
       "category": "GOVT_LEADER_ORDER",
       "badge": "GOVT / LEADER ORDER",
       "ticker": "HAL",
       "company_name": "Hindustan Aeronautics",
       "price": null,
-      "headline": "MoD inks Rs 650 crore contract with HAL",
-      "meta": "EquityBulls"
+      "headline": "HAL shares jump over 4% to 29-month high after Rs 650 crore defence order",
+      "meta": "Moneycontrol.com"
     },
     {
       "id": "YOY_RELIANCE",
@@ -254,7 +254,7 @@
       "badge": "STRONG YoY RESULTS",
       "ticker": "RELIANCE",
       "company_name": "Reliance Industries",
-      "price": 1271.0,
+      "price": 1240.0,
       "headline": "Quarterly growth alert: Revenue +29.8% YoY | Net Profit +40.7% YoY.",
       "meta": "YoY Earnings Screen"
     },
@@ -264,7 +264,7 @@
       "badge": "STRONG YoY RESULTS",
       "ticker": "BHARTIARTL",
       "company_name": "Bharti Airtel",
-      "price": 2021.2,
+      "price": 2020.8,
       "headline": "Quarterly growth alert: Revenue +16.7% YoY | Net Profit +26.0% YoY.",
       "meta": "YoY Earnings Screen"
     },
@@ -274,7 +274,7 @@
       "badge": "STRONG YoY RESULTS",
       "ticker": "TCS",
       "company_name": "Tata Consultancy Services",
-      "price": 2630.0,
+      "price": 2562.1,
       "headline": "Quarterly growth alert: Revenue +11.2% YoY | Net Profit +15.0% YoY.",
       "meta": "YoY Earnings Screen"
     },
@@ -284,7 +284,7 @@
       "badge": "STRONG YoY RESULTS",
       "ticker": "HDFCBANK",
       "company_name": "HDFC Bank",
-      "price": 874.2,
+      "price": 879.0,
       "headline": "Quarterly growth alert: Revenue +80.8% YoY | Net Profit +21.3% YoY.",
       "meta": "YoY Earnings Screen"
     },
@@ -294,7 +294,7 @@
       "badge": "STRONG YoY RESULTS",
       "ticker": "ICICIBANK",
       "company_name": "ICICI Bank",
-      "price": 1667.5,
+      "price": 1633.3,
       "headline": "Quarterly growth alert: Revenue +15.8% YoY | Net Profit +22.1% YoY.",
       "meta": "YoY Earnings Screen"
     },
@@ -304,7 +304,7 @@
       "badge": "STRONG YoY RESULTS",
       "ticker": "SBIN",
       "company_name": "State Bank of India",
-      "price": 1119.4,
+      "price": 1074.0,
       "headline": "Quarterly growth alert: Revenue +7.8% YoY | Net Profit +20.4% YoY.",
       "meta": "YoY Earnings Screen"
     },
@@ -314,7 +314,7 @@
       "badge": "STRONG YoY RESULTS",
       "ticker": "LT",
       "company_name": "Larsen & Toubro",
-      "price": 4261.0,
+      "price": 4290.0,
       "headline": "Quarterly growth alert: Revenue +16.9% YoY | Net Profit +32.5% YoY.",
       "meta": "YoY Earnings Screen"
     },
@@ -324,7 +324,7 @@
       "badge": "STRONG YoY RESULTS",
       "ticker": "HAL",
       "company_name": "Hindustan Aeronautics",
-      "price": 5509.5,
+      "price": 5485.0,
       "headline": "Quarterly growth alert: Revenue +14.9% YoY | Net Profit +15.9% YoY.",
       "meta": "YoY Earnings Screen"
     },
@@ -334,7 +334,7 @@
       "badge": "STRONG YoY RESULTS",
       "ticker": "BEL",
       "company_name": "Bharat Electronics",
-      "price": 426.9,
+      "price": 423.2,
       "headline": "Quarterly growth alert: Revenue +26.5% YoY | Net Profit +19.9% YoY.",
       "meta": "YoY Earnings Screen"
     },
@@ -344,7 +344,7 @@
       "badge": "STRONG YoY RESULTS",
       "ticker": "M&M",
       "company_name": "Mahindra & Mahindra",
-      "price": 3523.2,
+      "price": 3489.2,
       "headline": "Quarterly growth alert: Revenue +25.6% YoY | Net Profit +25.8% YoY.",
       "meta": "YoY Earnings Screen"
     },
@@ -354,7 +354,7 @@
       "badge": "STRONG YoY RESULTS",
       "ticker": "BAJFINANCE",
       "company_name": "Bajaj Finance",
-      "price": 1094.7,
+      "price": 1079.2,
       "headline": "Quarterly growth alert: Revenue +26.7% YoY | Net Profit +28.4% YoY.",
       "meta": "YoY Earnings Screen"
     },
@@ -364,7 +364,7 @@
       "badge": "STRONG YoY RESULTS",
       "ticker": "TITAN",
       "company_name": "Titan Company",
-      "price": 4784.5,
+      "price": 4734.0,
       "headline": "Quarterly growth alert: Revenue +10.1% YoY | Net Profit +113.6% YoY.",
       "meta": "YoY Earnings Screen"
     },
@@ -375,7 +375,7 @@
       "ticker": "RELIANCE",
       "company_name": "Reliance Industries",
       "sector": "OIL_GAS_ENERGY",
-      "price": 1271.0,
+      "price": 1240.0,
       "headline": "#1 Conglomerate / Energy / Retail \u2014 core sector benchmark candidate.",
       "meta": "OIL GAS ENERGY"
     },
@@ -386,7 +386,7 @@
       "ticker": "BHARTIARTL",
       "company_name": "Bharti Airtel",
       "sector": "TELECOM",
-      "price": 2021.2,
+      "price": 2020.8,
       "headline": "#1 Listed Telecom / Digital \u2014 core sector benchmark candidate.",
       "meta": "TELECOM"
     },
@@ -397,7 +397,7 @@
       "ticker": "TCS",
       "company_name": "Tata Consultancy Services",
       "sector": "IT_SERVICES",
-      "price": 2630.0,
+      "price": 2562.1,
       "headline": "#1 IT Services Exporter \u2014 core sector benchmark candidate.",
       "meta": "IT SERVICES"
     },
@@ -408,7 +408,7 @@
       "ticker": "HDFCBANK",
       "company_name": "HDFC Bank",
       "sector": "BANKING",
-      "price": 874.2,
+      "price": 879.0,
       "headline": "#1 Private Sector Bank \u2014 core sector benchmark candidate.",
       "meta": "BANKING"
     },
@@ -419,7 +419,7 @@
       "ticker": "LT",
       "company_name": "Larsen & Toubro",
       "sector": "INFRASTRUCTURE",
-      "price": 4261.0,
+      "price": 4290.0,
       "headline": "#1 Engineering & Construction \u2014 core sector benchmark candidate.",
       "meta": "INFRASTRUCTURE"
     },
@@ -430,7 +430,7 @@
       "ticker": "HAL",
       "company_name": "Hindustan Aeronautics",
       "sector": "DEFENCE",
-      "price": 5509.5,
+      "price": 5485.0,
       "headline": "#1 Aerospace & Defence PSU \u2014 core sector benchmark candidate.",
       "meta": "DEFENCE"
     },
@@ -441,7 +441,7 @@
       "ticker": "M&M",
       "company_name": "Mahindra & Mahindra",
       "sector": "AUTOMOBILES",
-      "price": 3523.2,
+      "price": 3489.2,
       "headline": "#1 SUV & Tractor Leader \u2014 core sector benchmark candidate.",
       "meta": "AUTOMOBILES"
     },
@@ -452,7 +452,7 @@
       "ticker": "SUNPHARMA",
       "company_name": "Sun Pharmaceutical",
       "sector": "PHARMA",
-      "price": 2042.6,
+      "price": 2084.3,
       "headline": "#1 Indian Pharma Company \u2014 core sector benchmark candidate.",
       "meta": "PHARMA"
     }
